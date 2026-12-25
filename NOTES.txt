@@ -1,0 +1,18 @@
+my notes on backend 
+
+
+1- users and permissons (admin - accountant - manager - customer)
+
+
+2- needs to work on statastics (balance rate - accounts - assets - debts - revenues - etc) 
+
+3- accounts and basic info about accounts 
+
+4- purchases and sales (filters - adding - tables - notifications)
+
+5- balance needs to learn more about balance 
+
+6- server and improvise on db and routes and models 
+
+7- testing several times 
+

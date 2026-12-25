@@ -1,0 +1,222 @@
+[
+  {
+    "type": "revenue",
+    "accountId": "cmxtfqr2a0000sbwx4u8aba67",
+    "id": "cmxyyzczr00009ywxcsec76kc",
+    "handedBy": "احمد",
+    "handedTo": "sdsd",
+    "date": "2026-12-16",
+    "amount": "300",
+    "note": "sd"
+  },
+  {
+    "type": "revenue",
+    "accountId": "cmxtfqr2a0000sbwx4u8aba67",
+    "id": "cmxyyygde0000wqwx5y2303bv",
+    "handedBy": "احمد",
+    "handedTo": "sdsd",
+    "date": "2026-12-16",
+    "amount": "20000",
+    "note": "sd"
+  },
+  {
+    "type": "revenue",
+    "accountId": "cmxtfqr2a0000sbwx4u8aba67",
+    "id": "cmxyywju50000wlwxh02thu30",
+    "handedBy": "احمد",
+    "handedTo": "sdsd",
+    "date": "2026-12-16",
+    "amount": "40000",
+    "note": "sd"
+  },
+  {
+    "type": "payment",
+    "accountId": "cmxtfpy630000oiwx6hhy79vz",
+    "id": "cmxxr3ksq00015nwx0y1yhyum",
+    "handedBy": "خورشيد صديق",
+    "handedTo": "احمي",
+    "date": "2026-09-17",
+    "amount": "7000",
+    "note": "sdsd"
+  },
+  {
+    "type": "payment",
+    "accountId": "cmxtfqr2a0000sbwx4u8aba67",
+    "id": "cmxxr2rpd0000zjwxcc6rdzcx",
+    "handedBy": "خورشيد صديق",
+    "handedTo": "احمي",
+    "date": "2026-09-17",
+    "amount": "155000",
+    "note": "sdsd"
+  },
+  {
+    "type": "revenue",
+    "accountId": "cmxtfqr2a0000sbwx4u8aba67",
+    "id": "cmxxr21650000yfwxhu2yg8ug",
+    "handedBy": "احمد",
+    "handedTo": "sdsd",
+    "date": "2026-12-16",
+    "amount": "40000",
+    "note": "sd"
+  },
+  {
+    "type": "revenue",
+    "accountId": "cmxtfqr2a0000sbwx4u8aba67",
+    "id": "cmxxr203n0005dmwx8lzs8dea",
+    "handedBy": "احمد",
+    "handedTo": "sdsd",
+    "date": "2026-12-16",
+    "amount": "40000",
+    "note": "sd"
+  },
+  {
+    "type": "revenue",
+    "accountId": "cmxtfqr2a0000sbwx4u8aba67",
+    "id": "cmxxqz3da0000cqwxfrksd950",
+    "handedBy": "احمد",
+    "handedTo": "sdsd",
+    "date": "2026-12-16",
+    "amount": "40000",
+    "note": "sd"
+  },
+  {
+    "type": "revenue",
+    "accountId": "cmxtfqr2a0000sbwx4u8aba67",
+    "id": "cmxxqz2fl0000bnwx08t5b8gp",
+    "handedBy": "احمد",
+    "handedTo": "sdsd",
+    "date": "2026-12-16",
+    "amount": "40000",
+    "note": "sd"
+  },
+  {
+    "type": "revenue",
+    "accountId": "cmxtfqr2a0000sbwx4u8aba67",
+    "id": "cmxxqz1co00001fwx4v3572v9",
+    "handedBy": "احمد",
+    "handedTo": "sdsd",
+    "date": "2026-12-16",
+    "amount": "40000",
+    "note": "sd"
+  },
+  {
+    "type": "payment",
+    "accountId": "cmxtfpy630000oiwx6hhy79vz",
+    "id": "cmxxqy5rw0000nmwx5ajbhpev",
+    "handedBy": "خورشيد صديق",
+    "handedTo": "احمي",
+    "date": "2026-09-17",
+    "amount": "20000",
+    "note": "sdsd"
+  },
+  {
+    "type": "revenue",
+    "accountId": "cmxtfpy630000oiwx6hhy79vz",
+    "id": "cmxw747w70000lswx6it5g9xj",
+    "handedBy": "احمد",
+    "handedTo": "sdsd",
+    "date": "2026-12-16",
+    "amount": "2323",
+    "note": "sd"
+  },
+  {
+    "type": "revenue",
+    "accountId": "cmxtfpy630000oiwx6hhy79vz",
+    "id": "cmxw7432y0000k4wxedeyeao8",
+    "handedBy": "احمد",
+    "handedTo": "sdsd",
+    "date": "2026-12-16",
+    "amount": "2323",
+    "note": "sd"
+  },
+  {
+    "type": "payment",
+    "accountId": "cmxtfpy630000oiwx6hhy79vz",
+    "id": "cmxw73yi20000iswx0b3c2dq7",
+    "handedBy": "خورشيد صديق",
+    "handedTo": "احمي",
+    "date": "2026-09-17",
+    "amount": "6000",
+    "note": "sdsd"
+  },
+  {
+    "type": "payment",
+    "accountId": "cmxtfpy630000oiwx6hhy79vz",
+    "id": "cmxw73ua40000xewxel882lt6",
+    "handedBy": "خورشيد صديق",
+    "handedTo": "احمي",
+    "date": "2026-09-17",
+    "amount": "6000",
+    "note": "sdsd"
+  },
+  {
+    "type": "revenue",
+    "accountId": "cmxtfpy630000oiwx6hhy79vz",
+    "id": "cmxw6dr2u0000vewx50sbcvuq",
+    "handedBy": "احمد",
+    "handedTo": "sdsd",
+    "date": "2026-12-16",
+    "amount": "2323",
+    "note": "sd"
+  },
+  {
+    "type": "payment",
+    "accountId": "cmxtfpy630000oiwx6hhy79vz",
+    "id": "cmxw6dk090000n6wxc9ww6aq0",
+    "handedBy": "خورشيد صديق",
+    "handedTo": "احمي",
+    "date": "2026-09-17",
+    "amount": "6000",
+    "note": "sdsd"
+  },
+  {
+    "type": "revenue",
+    "accountId": "cmxtfpy630000oiwx6hhy79vz",
+    "id": "cmxtfses200004twx2kre2yxr",
+    "handedBy": "احمد",
+    "handedTo": "عبيد",
+    "date": "2026-12-16",
+    "amount": "2323",
+    "note": "sd"
+  },
+  {
+    "type": "payment",
+    "accountId": "cmxtfqr2a0000sbwx4u8aba67",
+    "id": "cmxtfr4o400002xwx0nauhjc9",
+    "handedBy": "خورشيد صديق",
+    "handedTo": "احمي",
+    "date": "2026-09-17",
+    "amount": "6000",
+    "note": "sdsd"
+  },
+  {
+    "type": "payment",
+    "accountId": "cmxtfpy630000oiwx6hhy79vz",
+    "id": "cmxtfq8740000qewx6adk8m98",
+    "handedBy": "محمد",
+    "handedTo": "احمي",
+    "date": "2026-09-17",
+    "amount": "6000",
+    "note": "sdsd"
+  },
+  {
+    "type": "revenue",
+    "accountId": "cmxqfzl2100004cwxcwb25vy4",
+    "id": "cmxqg0e430000hqwxdla68wrh",
+    "handedBy": "احمد",
+    "handedTo": "عبيد",
+    "date": "2026-12-16",
+    "amount": "2323",
+    "note": "sd"
+  },
+  {
+    "type": "payment",
+    "accountId": "cmxqfzl2100004cwxcwb25vy4",
+    "id": "cmxqfzwhu0000a6wxfe811r2r",
+    "handedBy": "برزان",
+    "handedTo": "اسع]",
+    "date": "2026-09-17",
+    "amount": "6000",
+    "note": "sdsd"
+  }
+]

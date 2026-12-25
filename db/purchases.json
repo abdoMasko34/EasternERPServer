@@ -1,0 +1,49 @@
+[
+  {
+    "id": "cmxyxl73p00003xwxhrgx8wre",
+    "itemType": "حنطة",
+    "amount": "4000",
+    "price": "300",
+    "note": "لا يوجد",
+    "expenses": "2",
+    "totalPrice": 0,
+    "paymentType": "debt",
+    "clientId": "cmxw8u1ob0001c3wxdmg1efp3"
+  },
+  {
+    "id": "cmxw8u1o90000c3wxh888g29m",
+    "itemType": "حنطة",
+    "amount": "2000",
+    "price": "320",
+    "note": "لا يوجد",
+    "expenses": "200",
+    "totalPrice": 0,
+    "paymentType": "cash",
+    "client": "احمد كربشك",
+    "clientId": "cmxw8u1ob0001c3wxdmg1efp3"
+  },
+  {
+    "itemType": "wheat",
+    "price": 19.99,
+    "amount": 1000,
+    "item": "Wireless Mouse",
+    "note": "High precision wireless mouse",
+    "totalPrice": 39.98,
+    "buyer": "John Doe",
+    "id": "purchase_002",
+    "client": "احمد كربشك",
+    "clientId": "cmxw8u1ob0001c3wxdmg1efp3"
+  },
+  {
+    "itemType": "beans",
+    "price": 19.99,
+    "amount": 1000,
+    "item": "Wireless Mouse",
+    "note": "High precision wireless mouse",
+    "totalPrice": 39.98,
+    "buyer": "John Doe",
+    "id": "purchase_001",
+    "client": "احمد كربشك",
+    "clientId": "cmxw8u1ob0001c3wxdmg1efp3"
+  }
+]
