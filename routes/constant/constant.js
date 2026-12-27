@@ -8,6 +8,8 @@ const accountsFilePath = path.join(__dirname, "../../db/accounts.json");
 const transactionFilePath = path.join(__dirname, "../../db/transactions.json");
 const debtsFilePath = path.join(__dirname, "../../db/debts.json");
 const purchasesFilePath = path.join(__dirname, "../../db/purchases.json");
+const warehouseFilePath = path.join(__dirname, "../../warehouses.json");
+const ItemsFilePath = path.join(__dirname, "../../db/items.json");
 const loadTransactions = () => {
   if (!fs.existsSync(transactionFilePath)) {
     return [];
@@ -56,6 +58,30 @@ const writePurchases = (purchases) => {
   fs.writeFileSync(purchasesFilePath, JSON.stringify(purchases, null, 2));
 };
 
+const loadWarehouses = () => {
+  if (!fs.existsSync(warehouseFilePath)) {
+    return [];
+  }
+  const data = fs.readFileSync(warehouseFilePath);
+  return JSON.parse(data);
+};
+
+const writeWarehouse = (warehouse) => {
+  fs.writeFileSync(warehouseFilePath, JSON.stringify(warehouse, null, 2));
+};
+
+const loadItems = () => {
+  if (!fs.existsSync(ItemsFilePath)) {
+    return [];
+  }
+  const data = fs.readFileSync(ItemsFilePath);
+  return JSON.parse(data);
+};
+
+const writeItems = (items) => {
+  fs.writeFileSync(ItemsFilePath, JSON.stringify(items, null, 2));
+};
+
 module.exports = {
   loadAccounts,
   loadTransactions,
@@ -65,4 +91,8 @@ module.exports = {
   writeDebts,
   loadPurchases,
   writePurchases,
+  loadWarehouses,
+  writeWarehouse,
+  loadItems,
+  writeItems,
 };

@@ -2,7 +2,7 @@ const express = require("express");
 const router = express.Router();
 const fs = require("fs");
 const path = require("path");
-const { loadAccounts, loadTransactions } = require("./constant.js/constant");
+const { loadAccounts, loadTransactions } = require("./constant/constant");
 const cuid = require("cuid");
 
 // // -1- recipts

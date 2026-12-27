@@ -7,7 +7,7 @@ const {
   writeAccounts,
   loadTransactions,
   writeTransactions,
-} = require("./constant.js/constant");
+} = require("./constant/constant");
 const cuid = require("cuid");
 
 // Route to get all accounts

@@ -3,7 +3,7 @@ const router = express.Router();
 const Balance = require("../models/balance");
 const cuid = require("cuid");
 
-const { loadTransactions } = require("./constant.js/constant");
+const { loadTransactions } = require("./constant/constant");
 
 // // -1- recipts
 router.get("/totalBalance", (req, res) => {

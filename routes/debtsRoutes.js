@@ -1,6 +1,6 @@
 const express = require("express");
 const router = express.Router();
-const { loadDebts } = require("./constant.js/constant");
+const { loadDebts } = require("./constant/constant");
 
 // debts
 router.get("/", (req, res) => {

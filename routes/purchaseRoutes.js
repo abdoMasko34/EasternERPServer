@@ -4,7 +4,7 @@ const {
   loadAccounts,
   loadTransactions,
   loadPurchases,
-} = require("./constant.js/constant");
+} = require("./constant/constant");
 const cuid = require("cuid");
 
 // Route to get all purchases

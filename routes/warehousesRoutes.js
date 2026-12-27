@@ -6,17 +6,7 @@ const Warehouse = require("../models/warehouse");
 const filePath = path.join(__dirname, "../db/warehouses.json");
 const cuid = require("cuid");
 
-const loadWarehouses = () => {
-  if (!fs.existsSync(filePath)) {
-    return [];
-  }
-  const data = fs.readFileSync(filePath);
-  return JSON.parse(data);
-};
-
-const writeWarehouse = (warehouse) => {
-  fs.writeFileSync(filePath, JSON.stringify(warehouse, null, 2));
-};
+const { loadWarehouses, writeWarehouse } = require("./constant/constant");
 
 router.get("/", (req, res) => {
   try {
